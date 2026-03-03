@@ -1,0 +1,113 @@
+/* Main navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.navbar .logo {
+  width: 120px;
+  cursor: pointer;
+}
+.navbar-search-icon{
+    position: relative;
+}
+/* Navigation menu */
+.navbarmenu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin-left: 100px;
+  padding-left: 30px;
+}
+
+.navbarmenu a {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.navbarmenu li:hover {
+  color: #007bff;
+}
+
+/* Right section of navbar */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  padding-left: 40px;
+}
+
+/* Search and basket icons */
+.navbar-right img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+/* Additional search styling */
+.navbar-search-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+}
+
+/* Notification dot */
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  right: -4px;
+}
+
+/* Signin button */
+.navbar button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.navbar button:hover {
+  background-color: #0056b3;
+}
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e; 
+
+}
+/* Responsive layout */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+
+  .navbarmenu {
+    gap: 12px;
+  }
+
+  .navbar-right {
+    gap: 10px;
+  }
+
+  .navbar .logo {
+    width: 100px;
+  }
+}

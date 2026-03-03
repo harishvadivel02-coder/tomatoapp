@@ -1,0 +1,131 @@
+/* Footer.css */
+
+/* Main container */
+.footer {
+    background-color: #434448;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+/* Content layout */
+.footercontent {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Left section */
+.footercontent-left {
+    flex: 1 1 300px;
+    text-align: left;
+}
+
+.footercontent-left img {
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.footercontent-left p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Social icons */
+.footersocial {
+    display: flex;
+    gap: 10px;
+}
+
+.footersocial img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.footersocial img:hover {
+    transform: scale(1.2);
+}
+
+/* Center section */
+.footercontent-center {
+    flex: 1 1 200px;
+    text-align: left;
+}
+
+.footercontent-center h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footercontent-center ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footercontent-center ul li {
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.footercontent-center ul li:hover {
+    text-decoration: underline;
+}
+
+/* Right section */
+.footercontent-right {
+    flex: 1 1 200px;
+    text-align: left;
+}
+
+.footercontent-right h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footercontent-right ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footercontent-right ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Horizontal rule */
+.footer hr {
+    margin: 30px 0;
+    border-color: #444;
+}
+
+/* Copyright */
+.footer p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footercontent {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footercontent-left,
+    .footercontent-center,
+    .footercontent-right {
+        text-align: center;
+    }
+
+    .footercontent-left img {
+        margin: 0 auto 15px;
+    }
+}
